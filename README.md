@@ -59,6 +59,6 @@ Then visit `http://127.0.0.1:8000/`.
 
 ## Design notes
 
-- Calm blue–slate academic palette (color feel inspired by peer portfolios; layout is distinct).
-- Name is the hero signal; light motion only (hero entrance + wave draw + section fade).
+- Clean one-page academic layout (structure inspired by common researcher pages such as salmanali96.github.io; layout/content are distinct).
+- Calm blue accent on white; profile header + continuous sections; minimal motion.
 - Plain static HTML/CSS/JS — no build step.
