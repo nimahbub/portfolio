@@ -1,83 +1,297 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>My Resume</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Nosin Ibna Mahbub — PhD researcher in time series forecasting at Kyung Hee University." />
+  <title>Nosin Ibna Mahbub · PhD Researcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-    <div class="side_wrapper">
-        <div class="image_wrapper">
-            <img src="images/moon.jpg" alt="">
+  <div class="page-bg" aria-hidden="true"></div>
 
-        </div>
-        <div class="menu_wrapper">
-            <ul>
-                <li><a href="#">ABOUT</a></li>
-                <li><a href="#">EDUCATION</a></li>
-                <li><a href="#">SKILLS</a></li>
-                <li><a href="#">INTEREST</a></li>
-            </ul>
-        </div>
-    </div>
-    <div class="contant_wrapper">
-        <div class="about">
-            <h1>Nosin Ibna <span class="color">Mahbub</span></h1>
-            <h3>Kushtia-Bangladesh,mob:01767914753,<span class="color">email:nosin.pic@gmail.com</span></h3>
-            <p>I have learing core programming last couple of year.I have intermediate knowledge
-                of web desing and python programming.<br>I have vast knowledge about HTML5 ,CSS3 ,JS,Jquery.I have done couple of project in web designing.
+  <header class="site-header">
+    <a class="brand-mark" href="#top">NIM</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#research">Research</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-            </p>
-            <div class="icon">
-               <a href="https://www.facebook.com/nosin.mahbub" target="_blank"><i class="fa">&#xf230;</i></a> 
-               <a href="https://github.com/nimahbub" target="_blank"> <i class="fa">&#xf092;</i></a>
-               <a href="https://twitter.com/ni_mahbub" target="_blank"><i class="fa">&#xf099; </i></a> 	
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-name">
+      <p class="hero-role">PhD Researcher · Kyung Hee University</p>
+      <h1 id="hero-name" class="hero-name">Nosin Ibna Mahbub</h1>
+      <p class="hero-lede">
+        I study time series forecasting for cloud systems—workload prediction,
+        domain adaptation, and robust models that stay reliable under change.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#publications">Publications</a>
+        <a class="btn btn-ghost" href="#contact">Contact</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="wave-chart" viewBox="0 0 640 160" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="currentColor" stop-opacity="0.18" />
+              <stop offset="100%" stop-color="currentColor" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path class="wave-area" d="M0,110 C40,95 70,125 110,100 C150,75 180,40 220,55 C260,70 290,120 330,105 C370,90 400,35 440,50 C480,65 510,95 550,80 C580,70 610,45 640,55 L640,160 L0,160 Z" fill="url(#waveFill)" />
+          <path class="wave-line" d="M0,110 C40,95 70,125 110,100 C150,75 180,40 220,55 C260,70 290,120 330,105 C370,90 400,35 440,50 C480,65 510,95 550,80 C580,70 610,45 640,55" fill="none" stroke="currentColor" stroke-width="2.5" />
+        </svg>
+      </div>
+    </section>
 
+    <section id="research" class="section research">
+      <div class="section-inner">
+        <h2>Research</h2>
+        <p class="section-lede">
+          My work centers on <strong>time series forecasting</strong>—especially
+          cloud workload prediction, predictive autoscaling, and models that
+          transfer across domains without losing reliability.
+        </p>
+        <ul class="interest-list">
+          <li>Cloud workload &amp; resource-demand forecasting</li>
+          <li>Domain adaptation for inter-cluster prediction</li>
+          <li>Robustness and adversarial reliability of forecasting models</li>
+          <li>Edge AI and predictive autoscaling</li>
+        </ul>
+        <p class="research-note">
+          Graduate Research Assistant in the Intelligent Computing and Security
+          Laboratory (advisor: Prof. Eui-Nam Huh), School of Computing,
+          Kyung Hee University.
+        </p>
+      </div>
+    </section>
+
+    <section id="education" class="section education">
+      <div class="section-inner">
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <div class="timeline-meta">
+              <span class="when">Mar 2023 – Present</span>
+              <span class="where">Yongin-si, South Korea</span>
             </div>
-            
-               
-            
+            <h3>Ph.D. in Artificial Intelligence</h3>
+            <p class="org">Kyung Hee University (KHU)</p>
+            <ul class="detail-list">
+              <li>GPA 4.14 / 4.30</li>
+              <li>Advisor: Prof. Eui-Nam Huh</li>
+            </ul>
+          </li>
+          <li>
+            <div class="timeline-meta">
+              <span class="when">Jan 2015 – Jan 2020</span>
+              <span class="where">Kushtia, Bangladesh</span>
+            </div>
+            <h3>Bachelor of Information and Communication Technology</h3>
+            <p class="org">Islamic University</p>
+            <ul class="detail-list">
+              <li>GPA 3.40 / 4.00</li>
+              <li>Advisor: Prof. Bikash Chandra Singh</li>
+              <li>Thesis: Comparative Sentiment Analysis and Context Learning of Microblogging dataset on Coronavirus Pandemic Situation</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-        </div>
-       
-        <div class="education">
-            <h1>EDUCATION</h1>
-            <h3>ISLAMIC UNIVERSITY</h3>
-            <h4>BACHELOR OF SCIENCE</h4>
-            <p>Information & Communiction Engineering</p>
-            <p id="date">January 2015- Decmber 2019</p>
+    <section id="publications" class="section publications">
+      <div class="section-inner">
+        <h2>Publications</h2>
+        <p class="section-lede">
+          Selected works from
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=l0jNd-YAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" rel="noopener noreferrer" target="_blank">Google Scholar</a>
+          (sorted by year). Full list on Scholar.
+        </p>
 
-        </div>
-        <div class="skills">
-            <h1>SKILLS</h1>
-            <h3>Programming language and tools</h3>
-             <ul>
-                 <li>HTML5</li>
-                 <li>CSS3</li>
-                 <li>jQuery</li>
-                 <li>PYTHON</li>
-                 
-             </ul>
+        <h3 class="year-label">2026</h3>
+        <ul class="pub-list">
+          <li>
+            <p class="pub-title">DeCoR: Decoupled Channel Routing Network for Workload Forecasting in Cloud Data Centers</p>
+            <p class="pub-meta"><span class="me">N. I. Mahbub</span>, A. K. Sinthia, E.-N. Huh, T. H. Hai, K. M. Jeong · <em>IEEE Internet of Things Journal</em>, 2026</p>
+          </li>
+          <li>
+            <p class="pub-title">Dual-Stream Temporal Order-Aware Transformer for Consumer-Centric Cloud Workload Prediction</p>
+            <p class="pub-meta"><span class="me">N. I. Mahbub</span>, A. K. Sinthia, K. Jeong, E.-N. Huh · <em>IEEE Transactions on Consumer Electronics</em>, 2026</p>
+          </li>
+          <li>
+            <p class="pub-title">Whole dataset context-aware prediction on the null values in time series data for faster inferencing with low complexity</p>
+            <p class="pub-meta">S. Akhter, <span class="me">N. I. Mahbub</span>, J. Park, E.-N. Huh · <em>Information Processing &amp; Management</em> 63 (2), 2026</p>
+          </li>
+        </ul>
 
-        </div>
+        <h3 class="year-label">2025</h3>
+        <ul class="pub-list">
+          <li>
+            <p class="pub-title">CacheMoE: Task-Aware Expert Model Caching for Multi-Task Inference in Distributed Edge IoT Networks</p>
+            <p class="pub-meta">A. K. Sinthia, <span class="me">N. I. Mahbub</span>, M. N. Sultan, E.-N. Huh · <em>IEEE Internet of Things Journal</em>, 2025</p>
+          </li>
+          <li>
+            <p class="pub-title">Why logit distillation works: A novel knowledge distillation technique by deriving target augmentation and logits distortion</p>
+            <p class="pub-meta">M. I. Hossain, S. Akhter, <span class="me">N. I. Mahbub</span>, C. S. Hong, E.-N. Huh · <em>Information Processing &amp; Management</em> 62 (3), 2025</p>
+          </li>
+          <li>
+            <p class="pub-title">Optimizing proactive content caching with mobility aware deep reinforcement &amp; asynchronous federate learning in VEC</p>
+            <p class="pub-meta">A. K. Sinthia, <span class="me">N. I. Mahbub</span>, E.-N. Huh · <em>ICT Express</em> 11 (2), 2025</p>
+          </li>
+          <li>
+            <p class="pub-title">DCNN-SMD: A Deep Convolutional Neural Network Model to Diagnosis, Prognosis, and Characterise Sperm Morphology</p>
+            <p class="pub-meta">A. A. N. Nafi, M. I. Hasan, <span class="me">N. I. Mahbub</span>, M. A. Hossain, M. Z. Islam · <em>Data Driven Applications for Industry 4.0 and Beyond</em>, 2025</p>
+          </li>
+        </ul>
 
-        
-        <div class="interest">
-            <h1>INTEREST</h1>
-            <P>
-                 Apart from being a web developer, I enjoy most of my time being outdoors. In the winter,
-                 I am an avid skiier and novice ice climber. During the warmer months here in Colorado, I enjoy mountain biking, free climbing, and kayaking.
-            </P>
-            <P id="para">
-                When forced indoors, I follow a number of sci-fi and fantasy genre movies and television shows, I am an aspiring chef, and I spend a large amount of my free time exploring the
-                latest technolgy advancements in the front-end web development world.
-            </P>
+        <h3 class="year-label">2024</h3>
+        <ul class="pub-list">
+          <li>
+            <p class="pub-title">Robustness of Workload Forecasting Models in Cloud Data Centers: A White-Box Adversarial Attack Perspective</p>
+            <p class="pub-meta"><span class="me">N. I. Mahbub</span>, M. D. Hossain, S. Akhter, M. I. Hossain, K. Jeong, E.-N. Huh · <em>IEEE Access</em> 12, 2024</p>
+          </li>
+          <li>
+            <p class="pub-title">ADAPT: Attention-Driven Domain Adaptation for Inter-cluster Workload Forecasting in Cloud Data Centers</p>
+            <p class="pub-meta"><span class="me">N. I. Mahbub</span>, A. K. Sinthia, M. Jeon, J. Park, E.-N. Huh · <em>International Conference on Cloud Computing (CLOUD)</em>, 2024</p>
+          </li>
+          <li>
+            <p class="pub-title">AMT: Adapter-based Modified Transformer for Efficient Inter-Cluster Cloud Workload Forecasting</p>
+            <p class="pub-meta"><span class="me">N. I. Mahbub</span>, A. K. Sinthia, S. Akhter, J. Park, E.-N. Huh · <em>KICS Conference</em>, 2024</p>
+          </li>
+        </ul>
 
-        </div>
+        <h3 class="year-label">2023 &amp; earlier</h3>
+        <ul class="pub-list">
+          <li>
+            <p class="pub-title">Detect Bangladeshi Mango Leaf Diseases Using Lightweight Convolutional Neural Network</p>
+            <p class="pub-meta"><span class="me">N. I. Mahbub</span>, F. Naznin, M. I. Hasan, S. M. R. Shifat, M. A. Hossain, M. Z. Islam · <em>ECCE</em>, 2023</p>
+          </li>
+          <li>
+            <p class="pub-title">RoseVision: An Android application to detect rose leaf diseases using modified convolutional neural network</p>
+            <p class="pub-meta">S. I. Nayan, S. M. Rahman, <span class="me">N. I. Mahbub</span> · <em>ICCIT</em>, 2023</p>
+          </li>
+          <li>
+            <p class="pub-title">Enhancing Cloud Service Failure Prediction Via Temporal Relationship Distillation</p>
+            <p class="pub-meta">S. Akhter, M. I. Hossain, M. D. Hossain, <span class="me">N. I. Mahbub</span>, E.-N. Huh · <em>CSCI</em>, 2023</p>
+          </li>
+          <li>
+            <p class="pub-title">Analysis and Prediction of User Sentiment on COVID-19 Pandemic Using Tweets</p>
+            <p class="pub-meta">N. Yeasmin, <span class="me">N. I. Mahbub</span>, M. K. Baowaly, B. C. Singh, Z. Alom, Z. Aung, et al. · <em>Big Data and Cognitive Computing</em> 6 (2), 2022</p>
+          </li>
+          <li>
+            <p class="pub-title">Identification of Black Fungus Diseases Using CNN and Transfer-Learning Approach</p>
+            <p class="pub-meta">M. I. Hasan, <span class="me">N. I. Mahbub</span>, B. Sarkar · <em>ICCA</em>, 2022</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-    </div>
+    <section id="experience" class="section experience">
+      <div class="section-inner">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="timeline-meta">
+              <span class="when">Mar 2023 – Present</span>
+              <span class="where">South Korea</span>
+            </div>
+            <h3>Graduate Research Assistant</h3>
+            <p class="org">Kyung Hee University · Intelligent Computing and Security Laboratory</p>
+            <p class="role-note">Combined Ph.D. research in artificial intelligence, cloud workload forecasting, and edge AI.</p>
+          </li>
+          <li>
+            <div class="timeline-meta">
+              <span class="when">Jan 2022 – Feb 2023</span>
+              <span class="where">Barishal, Bangladesh</span>
+            </div>
+            <h3>Lecturer</h3>
+            <p class="org">Department of Computer Science and Engineering, University of Global Village</p>
+          </li>
+          <li>
+            <div class="timeline-meta">
+              <span class="when">Apr 2019 – Jan 2022</span>
+              <span class="where">Bangladesh</span>
+            </div>
+            <h3>Research Assistant</h3>
+            <p class="org">Data Privacy &amp; Security Lab</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-inner">
+        <h2>Selected projects</h2>
+        <p class="section-lede">
+          Research-oriented repositories on
+          <a href="https://github.com/nimahbub" rel="noopener noreferrer" target="_blank">GitHub</a>
+          related to time series forecasting.
+        </p>
+        <ul class="project-list">
+          <li>
+            <a href="https://github.com/nimahbub/AEFIN" rel="noopener noreferrer" target="_blank">
+              <span class="project-name">AEFIN</span>
+              <span class="project-desc">Non-stationary time series forecasting with Fourier analysis and cross-attention.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/nimahbub/AST" rel="noopener noreferrer" target="_blank">
+              <span class="project-name">AST</span>
+              <span class="project-desc">Adversarial Sparse Transformer for time series forecasting.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/nimahbub/Awesome-Multimodal-LLMs-Time-Series" rel="noopener noreferrer" target="_blank">
+              <span class="project-name">Awesome Multimodal LLMs × Time Series</span>
+              <span class="project-desc">Curated papers at the intersection of multimodal LLMs and time series analysis.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/nimahbub/deep-forecasting" rel="noopener noreferrer" target="_blank">
+              <span class="project-name">deep-forecasting</span>
+              <span class="project-desc">Multivariate forecasting with LSTM networks and DeepLIFT interpretation.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/nimahbub/Pytorch-Transfomer" rel="noopener noreferrer" target="_blank">
+              <span class="project-name">Pytorch-Transfomer</span>
+              <span class="project-desc">Transformer architecture applied to time series prediction.</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-inner">
+        <h2>Contact</h2>
+        <p class="section-lede">
+          Open to research collaboration on time series forecasting and cloud AI.
+        </p>
+        <ul class="contact-list">
+          <li><a href="mailto:mahbub.nosin@gmail.com">mahbub.nosin@gmail.com</a></li>
+          <li><a href="https://scholar.google.com/citations?user=l0jNd-YAAAAJ" rel="noopener noreferrer" target="_blank">Google Scholar</a></li>
+          <li><a href="https://www.researchgate.net/profile/Nosin-Ibna-Mahbub" rel="noopener noreferrer" target="_blank">ResearchGate</a></li>
+          <li><a href="https://www.linkedin.com/in/nosinmahmud/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+          <li><a href="https://github.com/nimahbub" rel="noopener noreferrer" target="_blank">GitHub</a></li>
+          <li><a href="https://orcid.org/0000-0002-0858-5563" rel="noopener noreferrer" target="_blank">ORCID</a></li>
+          <li><a href="https://medium.com/@mahbub.nosin" rel="noopener noreferrer" target="_blank">Medium</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Nosin Ibna Mahbub</p>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
